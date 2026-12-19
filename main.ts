@@ -1,4 +1,4 @@
-// Mask API keys, emails, card numbers in order; leave every other byte untouched.
+// Mask API keys first, then emails, then card numbers; other bytes untouched.
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
